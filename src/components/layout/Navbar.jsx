@@ -20,7 +20,7 @@ export function Navbar({ theme, onToggleTheme }) {
           href="#top"
           className="whitespace-nowrap text-base font-semibold tracking-tight text-slate-900 transition-colors hover:text-[#be1e2d] dark:text-slate-50 dark:hover:text-[#e03e4c]"
         >
-          {PROFILE.shortName}
+          {PROFILE.name}
         </a>
 
         <nav aria-label="Primary navigation" className="hidden items-center gap-7 md:flex">
