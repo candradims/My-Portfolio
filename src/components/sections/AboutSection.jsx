@@ -22,19 +22,21 @@ export function AboutSection() {
           </Reveal>
 
           <Reveal delay={0.08} className="lg:col-span-8">
-            <p className="text-lg font-medium leading-relaxed text-slate-900 sm:text-xl dark:text-slate-100">
-              {leadParagraph}
-            </p>
+            <div className="rounded-xl border border-slate-200 bg-[#fcfdfe] p-6 sm:p-8 dark:border-slate-800 dark:bg-[#101624]">
+              <p className="text-justify text-lg font-medium leading-relaxed text-slate-900 sm:text-xl dark:text-slate-100">
+                {leadParagraph}
+              </p>
 
-            <div className="mt-8 grid grid-cols-1 gap-8 border-t border-slate-200/80 pt-8 sm:grid-cols-2 dark:border-slate-800/80">
-              {supportingParagraphs.map((paragraph) => (
-                <p
-                  key={paragraph}
-                  className="text-base leading-relaxed text-slate-600 dark:text-slate-300"
-                >
-                  {paragraph}
-                </p>
-              ))}
+              <div className="mt-6 grid grid-cols-1 gap-6 border-t border-slate-200/80 pt-6 sm:mt-8 sm:grid-cols-2 sm:gap-8 sm:pt-8 dark:border-slate-800/80">
+                {supportingParagraphs.map((paragraph) => (
+                  <p
+                    key={paragraph}
+                    className="text-justify text-base leading-relaxed text-slate-600 dark:text-slate-300"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
             </div>
           </Reveal>
         </div>
