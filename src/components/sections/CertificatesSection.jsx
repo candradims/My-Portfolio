@@ -54,12 +54,12 @@ export function CertificatesSection({ onSelectCertificate }) {
 
         <div
           ref={trackRef}
-          className="mt-4 flex snap-x snap-mandatory gap-6 overflow-x-auto pb-4 scroll-smooth"
+          className="mt-2 flex snap-x snap-mandatory gap-6 overflow-x-auto pt-2 pb-5 scroll-smooth"
         >
           {CERTIFICATES.map((cert) => (
             <article
               key={cert.id}
-              className="group flex w-[85vw] max-w-[380px] shrink-0 snap-start flex-col overflow-hidden rounded-xl border border-slate-200 bg-[#fcfdfe] transition-colors hover:border-slate-300 sm:w-[360px] dark:border-slate-800 dark:bg-[#101624] dark:hover:border-slate-700"
+              className="group flex w-[85vw] max-w-[380px] shrink-0 snap-start flex-col overflow-hidden rounded-xl border border-slate-200 bg-[#fcfdfe] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#be1e2d]/35 hover:shadow-lg hover:shadow-slate-900/[0.07] motion-reduce:hover:translate-y-0 sm:w-[360px] dark:border-slate-800 dark:bg-[#101624] dark:hover:border-[#e03e4c]/40 dark:hover:shadow-black/35"
             >
               <button
                 type="button"
@@ -71,7 +71,7 @@ export function CertificatesSection({ onSelectCertificate }) {
                   src={cert.image}
                   alt={cert.alt}
                   loading="lazy"
-                  className="aspect-[16/11] w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                  className="aspect-[16/11] w-full object-cover transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
                 />
               </button>
 
@@ -80,7 +80,7 @@ export function CertificatesSection({ onSelectCertificate }) {
                   <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
                     {cert.issuedDate}
                   </p>
-                  <h3 className="mt-1.5 text-base font-semibold leading-snug text-slate-900 dark:text-slate-50">
+                  <h3 className="mt-1.5 text-base font-semibold leading-snug text-slate-900 transition-colors duration-200 group-hover:text-[#be1e2d] dark:text-slate-50 dark:group-hover:text-[#e03e4c]">
                     {cert.title}
                   </h3>
                   <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">

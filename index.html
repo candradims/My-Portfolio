@@ -8,19 +8,8 @@
       name="description"
       content="Portfolio of Dimas Candra Febrian, Informatics Engineering Cum Laude graduate from PENS specializing in Full Stack Development, Software Quality Assurance, and DevOps."
     />
-    <script>
-      (function () {
-        try {
-          var stored = localStorage.getItem('portfolio-theme');
-          var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (stored === 'dark' || (!stored && prefersDark)) {
-            document.documentElement.classList.add('dark');
-          }
-        } catch (e) {}
-      })();
-    </script>
   </head>
-  <body class="bg-[#f8fafc] text-slate-900 antialiased selection:bg-[#be1e2d]/15 selection:text-[#be1e2d] dark:bg-[#0b101b] dark:text-slate-100 dark:selection:bg-[#e03e4c]/25 dark:selection:text-white">
+  <body class="bg-[#f8fafc] text-slate-900 antialiased selection:bg-[#be1e2d]/15 selection:text-[#be1e2d]">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

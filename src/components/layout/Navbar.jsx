@@ -1,12 +1,12 @@
 'use client';
 
 import { useState } from 'react';
-import { List, Moon, Sun, X } from '@phosphor-icons/react';
+import { List, X } from '@phosphor-icons/react';
 import { NAV_ITEMS, PRIMARY_CONTACT_CTA, Z_INDEX } from '@/constants/layout';
 import { PROFILE } from '@/data/profile';
 import { useBodyScrollLock } from '@/hooks/useBodyScrollLock';
 
-export function Navbar({ theme, onToggleTheme }) {
+export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useBodyScrollLock(menuOpen, () => setMenuOpen(false));
@@ -36,18 +36,9 @@ export function Navbar({ theme, onToggleTheme }) {
         </nav>
 
         <div className="flex items-center gap-2.5">
-          <button
-            type="button"
-            onClick={onToggleTheme}
-            aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 bg-[#fcfdfe] text-slate-700 transition-colors hover:bg-slate-100 hover:text-slate-900 active:scale-[0.98] dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
-          >
-            {theme === 'dark' ? <Sun size={18} weight="regular" /> : <Moon size={18} weight="regular" />}
-          </button>
-
           <a
             href="#contact"
-            className="hidden whitespace-nowrap rounded-lg bg-[#be1e2d] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#9f1825] active:scale-[0.98] md:inline-flex dark:bg-[#e03e4c] dark:hover:bg-[#c82d3b]"
+            className="hidden whitespace-nowrap rounded-lg bg-[#be1e2d] px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-[#9f1825] active:scale-[0.98] md:inline-flex"
           >
             {PRIMARY_CONTACT_CTA}
           </a>

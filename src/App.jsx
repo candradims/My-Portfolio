@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { useTheme } from '@/hooks/useTheme';
 import { Navbar } from '@/components/layout/Navbar';
 import { HeroSection } from '@/components/sections/HeroSection';
 import { ProjectsSection } from '@/components/sections/ProjectsSection';
@@ -11,13 +10,12 @@ import { ProjectModal } from '@/components/ui/ProjectModal';
 import { CertificateModal } from '@/components/ui/CertificateModal';
 
 export default function App() {
-  const { theme, toggleTheme } = useTheme();
   const [selectedProject, setSelectedProject] = useState(null);
   const [selectedCertificate, setSelectedCertificate] = useState(null);
 
   return (
-    <div className="min-h-[100dvh] bg-[#f8fafc] text-slate-900 dark:bg-[#0b101b] dark:text-slate-100">
-      <Navbar theme={theme} onToggleTheme={toggleTheme} />
+    <div className="min-h-[100dvh] bg-[#f8fafc] text-slate-900">
+      <Navbar />
 
       <main>
         <HeroSection />
