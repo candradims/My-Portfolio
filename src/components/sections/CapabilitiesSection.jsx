@@ -16,16 +16,8 @@ const CAPABILITY_ICONS = {
   devops: CloudArrowUp,
 };
 
-const TONE_CLASSES = {
-  accent:
-    'border-[#be1e2d]/20 bg-[#be1e2d]/[0.05] dark:border-[#e03e4c]/25 dark:bg-[#e03e4c]/[0.08]',
-  surface:
-    'border-slate-200 bg-[#fcfdfe] dark:border-slate-800 dark:bg-[#101624]',
-  contrast:
-    'border-slate-300/80 bg-slate-100/90 dark:border-slate-700/80 dark:bg-[#161f33]',
-  tinted:
-    'border-slate-200 bg-slate-50 dark:border-slate-800 dark:bg-[#0d1320]',
-};
+const CAPABILITY_CARD_CLASS =
+  'group flex h-full flex-col justify-between rounded-xl border border-slate-200 bg-[#fcfdfe] p-6 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#be1e2d]/35 hover:shadow-lg hover:shadow-slate-900/[0.06] motion-reduce:hover:translate-y-0 dark:border-slate-800 dark:bg-[#101624] dark:hover:border-[#e03e4c]/40 dark:hover:shadow-black/30';
 
 export function CapabilitiesSection() {
   return (
@@ -48,14 +40,12 @@ export function CapabilitiesSection() {
             const Icon = CAPABILITY_ICONS[item.icon] || Browser;
             return (
               <Reveal key={item.id} delay={idx * 0.05} className="h-full">
-                <div
-                  className={`flex h-full flex-col justify-between rounded-xl border p-6 ${TONE_CLASSES[item.tone]}`}
-                >
+                <div className={CAPABILITY_CARD_CLASS}>
                   <div>
-                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200/90 bg-white text-[#be1e2d] dark:border-slate-700/80 dark:bg-slate-900 dark:text-[#e03e4c]">
+                    <div className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-slate-200/90 bg-white text-[#be1e2d] transition-all duration-300 ease-out group-hover:scale-105 group-hover:border-[#be1e2d] group-hover:bg-[#be1e2d] group-hover:text-white motion-reduce:group-hover:scale-100 dark:border-slate-700/80 dark:bg-slate-900 dark:text-[#e03e4c] dark:group-hover:border-[#e03e4c] dark:group-hover:bg-[#e03e4c] dark:group-hover:text-white">
                       <Icon size={20} weight="regular" />
                     </div>
-                    <h3 className="mt-4 text-lg font-semibold tracking-tight text-slate-900 dark:text-slate-50">
+                    <h3 className="mt-4 text-lg font-semibold tracking-tight text-slate-900 transition-colors duration-200 group-hover:text-[#be1e2d] dark:text-slate-50 dark:group-hover:text-[#e03e4c]">
                       {item.title}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -67,7 +57,7 @@ export function CapabilitiesSection() {
                     {item.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="rounded-lg border border-slate-200/90 bg-white/80 px-2.5 py-1 font-mono text-xs text-slate-700 dark:border-slate-700/80 dark:bg-slate-950/60 dark:text-slate-300"
+                        className="rounded-lg border border-slate-200/90 bg-white/80 px-2.5 py-1 font-mono text-xs text-slate-700 transition-colors duration-200 group-hover:border-slate-300 dark:border-slate-700/80 dark:bg-slate-950/60 dark:text-slate-300 dark:group-hover:border-slate-600"
                       >
                         {tech}
                       </span>
@@ -89,9 +79,11 @@ export function CapabilitiesSection() {
               {TOOLS.map((tool) => (
                 <li
                   key={tool.id}
-                  className="flex items-center gap-3 rounded-lg border border-slate-200/80 bg-[#fcfdfe] px-4 py-3 text-slate-700 transition-colors hover:border-slate-300 hover:text-slate-900 dark:border-slate-800 dark:bg-[#101624] dark:text-slate-300 dark:hover:border-slate-700 dark:hover:text-white"
+                  className="group flex items-center gap-3 rounded-lg border border-slate-200/80 bg-[#fcfdfe] px-4 py-3 text-slate-700 transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-[#be1e2d]/35 hover:text-slate-900 hover:shadow-md hover:shadow-slate-900/[0.05] motion-reduce:hover:translate-y-0 dark:border-slate-800 dark:bg-[#101624] dark:text-slate-300 dark:hover:border-[#e03e4c]/40 dark:hover:text-white dark:hover:shadow-black/25"
                 >
-                  <ToolIcon iconKey={tool.iconKey} label={tool.name} />
+                  <span className="transition-transform duration-200 ease-out group-hover:scale-110 group-hover:text-[#be1e2d] motion-reduce:group-hover:scale-100 dark:group-hover:text-[#e03e4c]">
+                    <ToolIcon iconKey={tool.iconKey} label={tool.name} />
+                  </span>
                   <span className="text-sm font-medium">{tool.name}</span>
                 </li>
               ))}

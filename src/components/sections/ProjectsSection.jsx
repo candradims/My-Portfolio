@@ -15,7 +15,7 @@ function ProjectVisual({ project, isWide = false }) {
             src={img.src}
             alt={img.alt}
             loading="lazy"
-            className="max-h-[300px] w-auto rounded-lg border border-slate-200/80 object-contain shadow-md shadow-slate-900/10 transition-transform duration-300 group-hover:scale-[1.02] dark:border-slate-700/80"
+            className="max-h-[300px] w-auto rounded-lg border border-slate-200/80 object-contain shadow-md shadow-slate-900/10 transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100 dark:border-slate-700/80"
           />
         ))}
       </div>
@@ -29,7 +29,7 @@ function ProjectVisual({ project, isWide = false }) {
           src={project.images[0].src}
           alt={project.images[0].alt}
           loading="lazy"
-          className="max-h-[340px] w-full rounded-lg border border-slate-200/80 object-contain shadow-sm transition-transform duration-300 group-hover:scale-[1.015] dark:border-slate-700/80"
+          className="max-h-[340px] w-full rounded-lg border border-slate-200/80 object-contain shadow-sm transition-transform duration-300 ease-out group-hover:scale-[1.02] motion-reduce:group-hover:scale-100 dark:border-slate-700/80"
         />
       </div>
     );
@@ -41,7 +41,7 @@ function ProjectVisual({ project, isWide = false }) {
         src={project.images[0].src}
         alt={project.images[0].alt}
         loading="lazy"
-        className="h-full w-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
+        className="h-full w-full object-cover object-top transition-transform duration-300 ease-out group-hover:scale-[1.03] motion-reduce:group-hover:scale-100"
       />
     </div>
   );
@@ -50,7 +50,7 @@ function ProjectVisual({ project, isWide = false }) {
 function WideProjectRow({ project, onSelectProject, reverse = false }) {
   return (
     <Reveal>
-      <article className="group grid grid-cols-1 overflow-hidden rounded-xl border border-slate-200 bg-[#fcfdfe] transition-colors hover:border-slate-300 lg:grid-cols-12 dark:border-slate-800 dark:bg-[#101624] dark:hover:border-slate-700">
+      <article className="group grid grid-cols-1 overflow-hidden rounded-xl border border-slate-200 bg-[#fcfdfe] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#be1e2d]/35 hover:shadow-lg hover:shadow-slate-900/[0.07] motion-reduce:hover:translate-y-0 lg:grid-cols-12 dark:border-slate-800 dark:bg-[#101624] dark:hover:border-[#e03e4c]/40 dark:hover:shadow-black/35">
         <button
           type="button"
           onClick={() => onSelectProject(project)}
@@ -71,7 +71,7 @@ function WideProjectRow({ project, onSelectProject, reverse = false }) {
             <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
               {project.category}
             </p>
-            <h3 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 dark:text-slate-50">
+            <h3 className="mt-2 text-2xl font-semibold tracking-tight text-slate-900 transition-colors duration-200 group-hover:text-[#be1e2d] dark:text-slate-50 dark:group-hover:text-[#e03e4c]">
               {project.title}
             </h3>
             <p className="mt-3 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -82,7 +82,7 @@ function WideProjectRow({ project, onSelectProject, reverse = false }) {
               {project.stack.map((tech) => (
                 <span
                   key={tech}
-                  className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                  className="rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-xs text-slate-700 transition-colors duration-200 group-hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:group-hover:border-slate-700"
                 >
                   {tech}
                 </span>
@@ -156,7 +156,7 @@ export function ProjectsSection({ onSelectProject }) {
           <div className="grid grid-cols-1 gap-8 md:grid-cols-2">
             {gridProjects.map((project, index) => (
               <Reveal key={project.id} delay={(index % 2) * 0.06}>
-                <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-[#fcfdfe] transition-colors hover:border-slate-300 dark:border-slate-800 dark:bg-[#101624] dark:hover:border-slate-700">
+                <article className="group flex h-full flex-col overflow-hidden rounded-xl border border-slate-200 bg-[#fcfdfe] transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[#be1e2d]/35 hover:shadow-lg hover:shadow-slate-900/[0.07] motion-reduce:hover:translate-y-0 dark:border-slate-800 dark:bg-[#101624] dark:hover:border-[#e03e4c]/40 dark:hover:shadow-black/35">
                   <button
                     type="button"
                     onClick={() => onSelectProject(project)}
@@ -171,7 +171,7 @@ export function ProjectsSection({ onSelectProject }) {
                       <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
                         {project.category}
                       </p>
-                      <h3 className="mt-1.5 text-xl font-semibold tracking-tight text-slate-900 dark:text-slate-50">
+                      <h3 className="mt-1.5 text-xl font-semibold tracking-tight text-slate-900 transition-colors duration-200 group-hover:text-[#be1e2d] dark:text-slate-50 dark:group-hover:text-[#e03e4c]">
                         {project.title}
                       </h3>
                       <p className="mt-2.5 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
@@ -182,7 +182,7 @@ export function ProjectsSection({ onSelectProject }) {
                         {project.stack.map((tech) => (
                           <span
                             key={tech}
-                            className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-xs text-slate-700 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300"
+                            className="rounded-lg border border-slate-200 bg-slate-50 px-2 py-0.5 font-mono text-xs text-slate-700 transition-colors duration-200 group-hover:border-slate-300 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300 dark:group-hover:border-slate-700"
                           >
                             {tech}
                           </span>
