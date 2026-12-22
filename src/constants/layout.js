@@ -9,7 +9,7 @@ export const Z_INDEX = {
 export const PRIMARY_CONTACT_CTA = 'Contact Me';
 
 export const NAV_ITEMS = [
-  { label: 'Work', href: '#projects' },
+  { label: 'Projects', href: '#projects' },
   { label: 'Capabilities', href: '#capabilities' },
   { label: 'About', href: '#about' },
   { label: 'Certificates', href: '#certificates' },
