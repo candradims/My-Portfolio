@@ -15,6 +15,7 @@ import bizly2 from '@/assets/images/projects/bizly-2.png';
 
 import finneta1 from '@/assets/images/projects/finneta-1.png';
 import finneta2 from '@/assets/images/projects/finneta-2.png';
+import finneta3 from '@/assets/images/projects/finneta-3.jpg';
 
 import sibk1 from '@/assets/images/projects/sibk-1.png';
 import sibk2 from '@/assets/images/projects/sibk-2.png';
@@ -99,6 +100,7 @@ export const PROJECTS = [
     link: 'https://github.com/candradims/KKF',
     linkLabel: 'View Repository',
     images: [
+      { src: finneta3, alt: 'PLN FinNeta Financial Network Feasibility System login screen' },
       { src: finneta1, alt: 'FinNeta revenue distribution and sales performance analytics' },
       { src: finneta2, alt: 'FinNeta proposal filter and contract evaluation table' },
     ],
