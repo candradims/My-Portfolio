@@ -39,7 +39,7 @@ export function CertificatesSection({ onSelectCertificate }) {
           <SectionHeading
             id="certificates-heading"
             title="Certifications"
-            description="Verified training programs and technical competency credentials from Dicoding, DBS Foundation, Indosat Ooredoo Hutchison, and UIN Malang."
+            description="Verified training programs and technical competency credentials from AWS Academy, Dicoding, DBS Foundation, Indosat Ooredoo Hutchison, and UIN Malang."
           />
         </Reveal>
 

@@ -1,3 +1,4 @@
+import certAwsCloudDeveloping from '@/assets/images/certificates/cert-aws-cloud-developing.jpg';
 import certDbs from '@/assets/images/certificates/cert-coding-camp-dbs.png';
 import certIdcamp from '@/assets/images/certificates/cert-idcamp-2025.png';
 import certToep from '@/assets/images/certificates/cert-toep-uin.png';
@@ -6,6 +7,17 @@ import certFlutter from '@/assets/images/certificates/cert-dicoding-flutter.png'
 import certFrontend from '@/assets/images/certificates/cert-dicoding-frontend.png';
 
 export const CERTIFICATES = [
+  {
+    id: 'aws-academy-cloud-developing',
+    title: 'AWS Academy Graduate - Cloud Developing',
+    subtitle: 'Training Badge (40 Course Hours)',
+    issuer: 'AWS Academy',
+    issuedDate: 'June 2026',
+    credentialId: 'xJBaZz0k',
+    verifyUrl: 'https://www.credly.com/go/xJBaZz0k',
+    image: certAwsCloudDeveloping,
+    alt: 'Certificate of Completion for AWS Academy Graduate - Cloud Developing',
+  },
   {
     id: 'coding-camp-dbs',
     title: 'Coding Camp powered by DBS Foundation',
