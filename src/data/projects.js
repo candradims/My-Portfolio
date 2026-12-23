@@ -7,6 +7,7 @@ import hris2 from '@/assets/images/projects/hris-2.png';
 
 import plazakreasi1 from '@/assets/images/projects/plazakreasi-1.png';
 import plazakreasi2 from '@/assets/images/projects/plazakreasi-2.png';
+import plazakreasi3 from '@/assets/images/projects/plazakreasi-3.jpg';
 
 import bizly1 from '@/assets/images/projects/bizly-1.png';
 import bizly2 from '@/assets/images/projects/bizly-2.png';
@@ -65,6 +66,7 @@ export const PROJECTS = [
     images: [
       { src: plazakreasi1, alt: 'Plaza Kreasi Store homepage hero and merchandise catalog' },
       { src: plazakreasi2, alt: 'Plaza Kreasi Store featured best-selling products grid' },
+      { src: plazakreasi3, alt: 'Plaza Kreasi Store product detail and ordering page' },
     ],
     aspect: 'standard',
   },
