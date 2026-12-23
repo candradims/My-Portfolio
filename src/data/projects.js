@@ -13,8 +13,8 @@ import plazakreasi3 from '@/assets/images/projects/plazakreasi-3.jpg';
 import bizly1 from '@/assets/images/projects/bizly-1.png';
 import bizly2 from '@/assets/images/projects/bizly-2.png';
 
-import finneta1 from '@/assets/images/projects/finneta-1.png';
-import finneta2 from '@/assets/images/projects/finneta-2.png';
+import finneta1 from '@/assets/images/projects/finneta-1.jpg';
+import finneta2 from '@/assets/images/projects/finneta-2.jpg';
 import finneta3 from '@/assets/images/projects/finneta-3.jpg';
 
 import sibk1 from '@/assets/images/projects/sibk-1.png';
