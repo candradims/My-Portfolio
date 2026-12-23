@@ -30,8 +30,8 @@ export const PROJECTS = [
     summary:
       'Internal enterprise platform for employee service requests, approval workflows, SLA monitoring, employee records, organizational structures, and contract administration.',
     stack: ['Laravel 13', 'Filament', 'Livewire', 'Blade', 'Tailwind CSS', 'PostgreSQL'],
-    link: null,
-    linkLabel: 'Internal Platform',
+    link: 'https://servicehub.silog.co.id/',
+    linkLabel: 'Visit Live App',
     images: [
       { src: servicehub1, alt: 'ServiceHub admin services management table' },
       { src: servicehub2, alt: 'ServiceHub Human Capital dashboard overview' },
