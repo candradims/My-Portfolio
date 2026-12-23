@@ -4,6 +4,7 @@ import servicehub3 from '@/assets/images/projects/servicehub-3.png';
 
 import hris1 from '@/assets/images/projects/hris-1.png';
 import hris2 from '@/assets/images/projects/hris-2.png';
+import hris3 from '@/assets/images/projects/hris-3.png';
 
 import plazakreasi1 from '@/assets/images/projects/plazakreasi-1.png';
 import plazakreasi2 from '@/assets/images/projects/plazakreasi-2.png';
@@ -48,6 +49,7 @@ export const PROJECTS = [
     link: 'https://payroll.plazakreasi.com/',
     linkLabel: 'Visit Live App',
     images: [
+      { src: hris3, alt: 'HRIS HR Console login screen' },
       { src: hris1, alt: 'HRIS payroll administration dashboard' },
       { src: hris2, alt: 'HRIS employee self-service portal for leave and payslips' },
     ],
