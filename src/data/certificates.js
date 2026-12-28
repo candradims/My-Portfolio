@@ -1,10 +1,4 @@
-import certAwsCloudDeveloping from '@/assets/images/certificates/cert-aws-cloud-developing.jpg';
-import certDbs from '@/assets/images/certificates/cert-coding-camp-dbs.png';
-import certIdcamp from '@/assets/images/certificates/cert-idcamp-2025.png';
-import certToep from '@/assets/images/certificates/cert-toep-uin.png';
-import certWebIntermediate from '@/assets/images/certificates/cert-dicoding-web-intermediate.png';
-import certFlutter from '@/assets/images/certificates/cert-dicoding-flutter.png';
-import certFrontend from '@/assets/images/certificates/cert-dicoding-frontend.png';
+import { getMediaUrl } from '@/utils/media';
 
 export const CERTIFICATES = [
   {
@@ -15,7 +9,7 @@ export const CERTIFICATES = [
     issuedDate: 'June 2026',
     credentialId: 'xJBaZz0k',
     verifyUrl: 'https://www.credly.com/go/xJBaZz0k',
-    image: certAwsCloudDeveloping,
+    image: getMediaUrl('images/certificates/cert-aws-cloud-developing.jpg'),
     alt: 'Certificate of Completion for AWS Academy Graduate - Cloud Developing',
   },
   {
@@ -26,7 +20,7 @@ export const CERTIFICATES = [
     issuedDate: 'July 2025',
     credentialId: 'CC25/GRAD/XXV-07/FC123D5Y1512',
     verifyUrl: null,
-    image: certDbs,
+    image: getMediaUrl('images/certificates/cert-coding-camp-dbs.png'),
     alt: 'Certificate of Completion for Coding Camp powered by DBS Foundation',
   },
   {
@@ -37,7 +31,7 @@ export const CERTIFICATES = [
     issuedDate: 'March 2026',
     credentialId: 'IDCAMP2025/L2-MP-052',
     verifyUrl: null,
-    image: certIdcamp,
+    image: getMediaUrl('images/certificates/cert-idcamp-2025.png'),
     alt: 'Certificate of Completion for IDCamp 2025 AI Multi-Platform App',
   },
   {
@@ -48,7 +42,7 @@ export const CERTIFICATES = [
     issuedDate: 'February 2026',
     credentialId: 'NVP7NYWGOZR0',
     verifyUrl: 'https://dicoding.com/certificates/NVP7NYWGOZR0',
-    image: certFlutter,
+    image: getMediaUrl('images/certificates/cert-dicoding-flutter.png'),
     alt: 'Dicoding competency certificate for Belajar Fundamental Aplikasi Flutter',
   },
   {
@@ -59,7 +53,7 @@ export const CERTIFICATES = [
     issuedDate: 'June 2025',
     credentialId: 'GRX53VMOYZ0M',
     verifyUrl: 'https://dicoding.com/certificates/GRX53VMOYZ0M',
-    image: certWebIntermediate,
+    image: getMediaUrl('images/certificates/cert-dicoding-web-intermediate.png'),
     alt: 'Dicoding competency certificate for Belajar Pengembangan Web Intermediate',
   },
   {
@@ -70,7 +64,7 @@ export const CERTIFICATES = [
     issuedDate: 'April 2025',
     credentialId: '4EXGVGMLDXRL',
     verifyUrl: 'https://dicoding.com/certificates/4EXGVGMLDXRL',
-    image: certFrontend,
+    image: getMediaUrl('images/certificates/cert-dicoding-frontend.png'),
     alt: 'Dicoding competency certificate for Belajar Fundamental Front-End Web Development',
   },
   {
@@ -81,7 +75,7 @@ export const CERTIFICATES = [
     issuedDate: 'March 2026',
     credentialId: '1153/PPBa/PP.01.1/03/26',
     verifyUrl: null,
-    image: certToep,
+    image: getMediaUrl('images/certificates/cert-toep-uin.png'),
     alt: 'Certificate of Achievement for Test of English Proficiency',
   },
 ];

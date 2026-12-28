@@ -1,4 +1,4 @@
-import portraitImg from '@/assets/images/portrait.png';
+import { getMediaUrl } from '@/utils/media';
 
 export const PROFILE = {
   name: 'Dimas Candra Febrian',
@@ -8,7 +8,7 @@ export const PROFILE = {
   subtext:
     'I am a Diploma graduate in Informatics Engineering from Politeknik Elektronika Negeri Surabaya (PENS) with Cum Laude honors, focusing on Full Stack Development, Software Quality Assurance, and DevOps.',
   portrait: {
-    src: portraitImg,
+    src: getMediaUrl('images/portrait.png'),
     alt: 'Portrait of Dimas Candra Febrian',
   },
   email: 'candradimas556@gmail.com',
