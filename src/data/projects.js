@@ -12,9 +12,9 @@ export const PROJECTS = [
     link: 'https://servicehub.silog.co.id/',
     linkLabel: 'Visit Live App',
     images: [
-      { src: getMediaUrl('images/projects/servicehub-1.png'), alt: 'ServiceHub admin services management table' },
-      { src: getMediaUrl('images/projects/servicehub-2.png'), alt: 'ServiceHub Human Capital dashboard overview' },
-      { src: getMediaUrl('images/projects/servicehub-3.png'), alt: 'ServiceHub employee service catalog by department' },
+      { src: getMediaUrl('images/projects/servicehub-katalog.png'), alt: 'ServiceHub Personal Panel service catalog by department' },
+      { src: getMediaUrl('images/projects/servicehub-sla.png'), alt: 'ServiceHub Admin Panel SLA monitoring and compliance dashboard' },
+      { src: getMediaUrl('images/projects/servicehub-ga.png'), alt: 'ServiceHub General Affair Panel vehicle brands management' },
     ],
     aspect: 'wide',
   },
