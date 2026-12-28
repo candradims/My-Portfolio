@@ -1,0 +1,14 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/r2/*"
+  to = "https://pub-6908dba0e10b4793b1ff8f56008013cc.r2.dev/:splat"
+  status = 200
+  force = true
+
+[[headers]]
+  for = "/r2/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
